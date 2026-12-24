@@ -1,0 +1,21 @@
+Trip ended: 2026-12-05 21:15
+  - Motorcycle | 12345678 | kuddus | zone 1 | 150.0 kg | 30 Tk
+  - Private Car | 2345678 | sdfghj | zone 7 | 1500.0 kg | 150 Tk
+  - Bus | 123456789 | asdfghjk | zone 4 | 10000.0 kg | 600 Tk
+  - Truck | 98768976 | uyfkuyg | zone 6 | 15000.0 kg | 900 Tk
+  Balance: SAFE: leaning RIGHT 8%
+  Vehicles: 4 | Load: 26650.0 kg | Total toll: 1680 Tk
+------------------------------------------
+Trip ended: 2026-12-05 21:27
+  - Bus | 0972e83r | dslkfs | zone 1 | 10000.0 kg | 600 Tk
+  - Motorcycle | 09873652 | adlkfaf | zone 6 | 150.0 kg | 30 Tk
+  Balance: RISK: leaning LEFT 24%  FRONT 25%
+  Vehicles: 2 | Load: 10150.0 kg | Total toll: 630 Tk
+------------------------------------------
+Trip ended: 2026-12-06 11:39
+  - Bus | dha -286181 | kabika | zone 1 | 10000.0 kg | 600 Tk
+  - Truck | dha-2938174 | aitfa | zone 7 | 15000.0 kg | 900 Tk
+  - Truck | a4dha-2398294 | nozroarg | zone 9 | 15000.0 kg | 900 Tk
+  Balance: RISK: leaning LEFT 25%  BACK 50%
+  Vehicles: 3 | Load: 40000.0 kg | Total toll: 2400 Tk
+------------------------------------------

@@ -1,0 +1,43 @@
+2026-12-05 21:13:26 | admin | LOGIN
+2026-12-05 21:13:35 | admin | ADDED Motorcycle 12345678 (has license)
+2026-12-05 21:13:45 | admin | ADDED Private Car 2345678 (has license)
+2026-12-05 21:13:57 | admin | BOARDED: Motorcycle 12345678 in zone 1 (toll 30 Tk)
+2026-12-05 21:14:13 | admin | BOARDED: Private Car 2345678 in zone 7 (toll 150 Tk)
+2026-12-05 21:14:34 | admin | ADDED Bus 123456789 (has license)
+2026-12-05 21:14:44 | admin | BOARDED: Bus 123456789 in zone 4 (toll 600 Tk)  - UNSAFE placement!
+2026-12-05 21:15:10 | admin | ADDED Truck 98768976 (has license)
+2026-12-05 21:15:17 | admin | BOARDED: Truck 98768976 in zone 6 (toll 900 Tk)
+2026-12-05 21:15:30 | admin | TRIP ENDED with 4 vehicles
+2026-12-05 21:21:09 | admin | LOGIN
+2026-12-05 21:21:23 | admin | ADDED Motorcycle 12435123 (has license)
+2026-12-05 21:21:24 | admin | BOARDED: Motorcycle 12435123 in zone 1 (toll 30 Tk)
+2026-12-05 21:21:39 | admin | ADDED Motorcycle 23141234 (has license)
+2026-12-05 21:21:41 | admin | BOARDED: Motorcycle 23141234 in zone 1 (toll 30 Tk)
+2026-12-05 21:26:47 | admin | LOGIN
+2026-12-05 21:26:56 | admin | ADDED Motorcycle 09873652 (has license)
+2026-12-05 21:27:06 | admin | ADDED Bus 0972e83r (has license)
+2026-12-05 21:27:11 | admin | BOARDED: Bus 0972e83r in zone 1 (toll 600 Tk)  - UNSAFE placement!
+2026-12-05 21:27:21 | admin | BOARDED: Motorcycle 09873652 in zone 6 (toll 30 Tk)  - UNSAFE placement!
+2026-12-05 21:27:39 | admin | TRIP ENDED with 2 vehicles
+2026-12-05 22:41:30 | admin | LOGIN
+2026-12-05 22:41:55 | admin | ADDED Motorcycle m.ll,.m.,m.,m. (has license)
+2026-12-05 22:42:18 | admin | BOARDED: Motorcycle m.ll,.m.,m.,m. in zone 1 (toll 30 Tk)
+2026-12-05 22:43:02 | admin | ADDED Private Car oiijlkjlkjl (has license)
+2026-12-05 22:43:17 | admin | ADDED Pickup khkkkkjkjbkhk (has license)
+2026-12-05 22:43:21 | admin | BOARDED: Pickup khkkkkjkjbkhk in zone 1 (toll 350 Tk)
+2026-12-05 22:43:25 | admin | BOARDED: Private Car oiijlkjlkjl in zone 1 (toll 150 Tk)
+2026-12-05 22:45:02 | admin | ADDED Truck i7iyuyutuyt (has license)
+2026-12-05 22:45:15 | admin | BOARDED: Truck i7iyuyutuyt in zone 9 (toll 900 Tk)  - UNSAFE placement!
+2026-12-06 11:35:29 | admin | LOGIN
+2026-12-06 11:36:12 | admin | ADDED Bus dha-2426782 (NO license)
+2026-12-06 11:36:30 | admin | ADDED Bus dha -286181 (has license)
+2026-12-06 11:36:56 | admin | BOARDED: Bus dha -286181 in zone 1 (toll 600 Tk)  - UNSAFE placement!
+2026-12-06 11:37:30 | admin | ADDED Truck dha-2938174 (has license)
+2026-12-06 11:37:41 | admin | BOARDED: Truck dha-2938174 in zone 7 (toll 900 Tk)  - UNSAFE placement!
+2026-12-06 11:38:05 | admin | ADDED Truck a4dha-2398294 (has license)
+2026-12-06 11:38:17 | admin | NOT BOARDED: a4dha-2398294 - zone 7 is too heavy (max 15000 kg per zone).
+2026-12-06 11:38:51 | admin | BOARDED: Truck a4dha-2398294 in zone 9 (toll 900 Tk)  - UNSAFE placement!
+2026-12-06 11:39:19 | admin | TRIP ENDED with 3 vehicles
+2026-12-09 10:51:12 | unknown | FAILED LOGIN attempt
+2026-12-09 10:51:24 | unknown | FAILED LOGIN attempt
+2026-12-09 10:51:46 | admin | LOGIN
